@@ -118,7 +118,7 @@ The ALU (Arithmetic Logic Unit) is the part of the computer's processor that doe
 | 0x0F   | FSM  | TEST      | 1           | NA        |
 | 0x10   | FSM  | CMP       | 1           | NA        |
 | 0x40   | MiCd | MUL       | n+1         | NA        |
-| 0x41   | MiCd | DIV       | lb+1        | NA        |
+| 0x41   | MiCd | DIV       | lb+2        | NA        |
 
 ## System Architecture & Design
 
