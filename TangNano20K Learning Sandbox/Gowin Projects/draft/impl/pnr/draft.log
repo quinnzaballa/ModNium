@@ -1,0 +1,31 @@
+Reading netlist file: "C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\TangNano20K Learning Sandbox\Gowin Projects\draft\impl\gwsynthesis\draft.vg"
+Parsing netlist file "C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\TangNano20K Learning Sandbox\Gowin Projects\draft\impl\gwsynthesis\draft.vg" completed
+Processing netlist completed
+Reading constraint file: "C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\TangNano20K Learning Sandbox\Gowin Projects\draft\src\draft.cst"
+Physical Constraint parsed completed
+Running placement......
+[10%] Placement Phase 0 completed
+[20%] Placement Phase 1 completed
+[30%] Placement Phase 2 completed
+WARN  (TA1132) :  'tck_pad_i' was determined to be a clock but was not created.
+[50%] Placement Phase 3 completed
+Running routing......
+[60%] Routing Phase 0 completed
+[70%] Routing Phase 1 completed
+[80%] Routing Phase 2 completed
+WARN  (PR1014) : Generic routing resource will be used to clock signal 'clk_d' by the specified constraint. And then it may lead to the excessive delay or skew
+[90%] Routing Phase 3 completed
+Running timing analysis......
+[95%] Timing analysis completed
+Placement and routing completed
+Bitstream generation in progress......
+Bitstream generation completed
+Running power analysis......
+[100%] Power analysis completed
+Generate file "C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\TangNano20K Learning Sandbox\Gowin Projects\draft\impl\pnr\draft.power.html" completed
+Generate file "C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\TangNano20K Learning Sandbox\Gowin Projects\draft\impl\pnr\draft.pin.html" completed
+Generate file "C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\TangNano20K Learning Sandbox\Gowin Projects\draft\impl\pnr\draft.rpt.html" completed
+Generate file "C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\TangNano20K Learning Sandbox\Gowin Projects\draft\impl\pnr\draft.rpt.txt" completed
+Generate file "C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\TangNano20K Learning Sandbox\Gowin Projects\draft\impl\pnr\draft.tr.html" completed
+Thu Nov 26 03:35:43 2026
+

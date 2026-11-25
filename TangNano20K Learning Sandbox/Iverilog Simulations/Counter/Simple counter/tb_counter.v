@@ -1,5 +1,7 @@
 `timescale 10ns/10ps
 
+// Programmning this is similar to wiring a Saleae. But this is much more stronger and capable, it can both analyze and change the datas.
+
 module tb_counter;
 
     reg clk = 1'b0;

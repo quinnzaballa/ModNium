@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="top" Register="93" Alu="28" Lut="131" T_Register="384(93)" T_Alu="50(28)" T_Lut="540(131)" T_Bsram="1(0)">
+ <SubModule name="controller1" Register="15" Alu="9" Lut="20" T_Register="15(15)" T_Alu="9(9)" T_Lut="20(20)"/>
+ <SubModule name="gw_gao_inst_0" Register="276" Alu="13" Lut="389" Bsram="1" T_Register="276(276)" T_Alu="13(13)" T_Lut="389(389)" T_Bsram="1(1)"/>
+</Module>

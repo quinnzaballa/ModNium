@@ -16,7 +16,7 @@ module counter (
 );
 
     initial begin
-        q <= 1'b0;
+        q <= 1'b0;  // Used to create initial value, since the ff might be in unknown state.
     end
     
     // This is your drawing board, you can declare wire and registers; You dont have to say its a output or input.

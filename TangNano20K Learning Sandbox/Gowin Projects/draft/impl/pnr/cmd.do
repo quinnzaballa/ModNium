@@ -1,0 +1,20 @@
+-d C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\TangNano20K Learning Sandbox\Gowin Projects\draft\impl\gwsynthesis\draft.vg
+-p GW2AR-18C-QFN88-8
+-pn GW2AR-LV18QN88C8/I7
+-cst C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\TangNano20K Learning Sandbox\Gowin Projects\draft\src\draft.cst
+-cfg C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\TangNano20K Learning Sandbox\Gowin Projects\draft\impl\pnr\device.cfg
+-sdc C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\TangNano20K Learning Sandbox\Gowin Projects\draft\src\draft.sdc
+-gao_crc 0111101001011010
+-bit
+-tr
+-ph
+-timing
+-cst_error
+-convert_sdp32_36_to_sdp16_18
+-place_option 0
+-route_option 0
+-clock_route_order 0
+-correct_hold 1
+-route_maxfan 23
+-global_freq 100.000
+-rtl_gao
