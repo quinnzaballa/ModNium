@@ -1,0 +1,25 @@
+{
+ "Device" : "GW2AR-18C",
+ "Files" : [
+  {
+   "Path" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/ARITHMETIC LOGIC UNIT/src/FADDER.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/ARITHMETIC LOGIC UNIT/src/LUNIT_gowin.vp",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/ARITHMETIC LOGIC UNIT/src/Macro_ALU.v",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/ARITHMETIC LOGIC UNIT/impl/temp/rtl_parser.result",
+ "Top" : "",
+ "VerilogStd" : "verilog_2001",
+ "VhdlStd" : "vhdl_93"
+}

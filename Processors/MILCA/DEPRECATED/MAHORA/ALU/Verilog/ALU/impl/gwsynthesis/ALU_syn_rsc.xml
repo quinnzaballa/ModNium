@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="ALU_top" Lut="62" T_Register="175(0)" T_Lut="247(62)">
+ <SubModule name="gw_gvio_inst_0" Register="175" Lut="185" T_Register="175(175)" T_Lut="185(185)"/>
+</Module>

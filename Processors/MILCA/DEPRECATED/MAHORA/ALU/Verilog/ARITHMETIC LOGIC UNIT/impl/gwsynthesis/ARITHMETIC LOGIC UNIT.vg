@@ -1,0 +1,35 @@
+//
+//Written by GowinSynthesis
+//Tool Version "V1.9.11.03 Education"
+//Sun Nov 29 23:28:34 2026
+
+//Source file index table:
+//file0 "\C:/Users/quinn\ matthew/OneDrive/Desktop/ModNium\ ISA/Processors/MILCA/MAHORA/ALU/Verilog/ARITHMETIC\ LOGIC\ UNIT/src/FADDER.v"
+//file1 "\C:/Users/quinn\ matthew/OneDrive/Desktop/ModNium\ ISA/Processors/MILCA/MAHORA/ALU/Verilog/ARITHMETIC\ LOGIC\ UNIT/src/LUNIT_gowin.vp"
+//file2 "\C:/Users/quinn\ matthew/OneDrive/Desktop/ModNium\ ISA/Processors/MILCA/MAHORA/ALU/Verilog/ARITHMETIC\ LOGIC\ UNIT/src/Macro_ALU.v"
+`pragma protect begin_protected
+`pragma protect version="2.3"
+`pragma protect author="default"
+`pragma protect author_info="default"
+`pragma protect encrypt_agent="GOWIN"
+`pragma protect encrypt_agent_info="GOWIN Encrypt Version 2.3"
+
+`pragma protect encoding=(enctype="base64", line_length=76, bytes=256)
+`pragma protect key_keyowner="GOWIN",key_keyname="GWK2023-09",key_method="rsa"
+`pragma protect key_block
+TU5DJ1s8RjU81vgORgnYRVRf0WpjF4/FmNksbpSHa02VrrBt0PQ2M2NE2Czprb+CQGSF1+O2InNm
+dAJFEP4PP6CsX+dcXmpzFfLw7NearN6BI32zKjItjEYF8lZlUxmD4SqV141vy9dgkft7HQDC8Qeh
+jDc+3WhFmVtb4tlpj3gXuNYvIrAO+am93XXfBtbNnpTMGMcpXadxpAbTaDxpnp+WdMOB6QkMZ8IB
+d9grImjEgZOnT8F7lhhqQoQQbz9v3qs9tlJ+I5Q/+7IhlAre2ofSlwxXGljrKPrelBfKb+golZ4D
+l36Wlrt+ahkDreCpbxkSqPMoDOsyYsFLqRjbkQ==
+
+`pragma protect encoding=(enctype="base64", line_length=76, bytes=208)
+`pragma protect data_keyowner="default-ip-vendor"
+`pragma protect data_keyname="default-ip-key"
+`pragma protect data_method="aes128-cfb"
+`pragma protect data_block
+HvcxYK/a/80eqnjpfMTVEyKTqOoeXtI0QVVYo1/0Z3Xtw8ojLDTVkDCNdiqQ1oHkn2c6K3N1ey9M
+nKTGv1uYX3NzqP7yTatRMfR4Mk22SzWpOckfsiDaG4qfcOuq9dUWy6SDuS7YmbLuzrdhffIg7ati
+18Jt84HOYEpY5wexzPUnEbcpgrP2kJJ8hoq5+BS46r5w/fzRXyv4pxtsKYvbAIeiefiiVpcJUog1
+ZHdjWktSb/QsyGA00NHju9ouijmAf+REwXlA9hpEgzuXKZwLrQ==
+`pragma protect end_protected

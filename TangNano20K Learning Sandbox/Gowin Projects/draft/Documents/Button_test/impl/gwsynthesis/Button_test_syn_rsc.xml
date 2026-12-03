@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="wokwi" Register="6" Alu="5" Lut="4" T_Register="129(6)" T_Alu="5(5)" T_Lut="132(4)">
+ <SubModule name="gw_gvio_inst_0" Register="123" Lut="128" T_Register="123(123)" T_Lut="128(128)"/>
+</Module>

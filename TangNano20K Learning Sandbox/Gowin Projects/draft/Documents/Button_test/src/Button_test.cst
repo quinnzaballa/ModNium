@@ -1,0 +1,13 @@
+//Copyright (C)2014-2025 Gowin Semiconductor Corporation.
+//All rights reserved. 
+//File Title: Physical Constraints file
+//Tool Version: V1.9.11.03 Education
+//Part Number: GW2AR-LV18QN88C8/I7
+//Device: GW2AR-18
+//Device Version: C
+//Created Time: Sat 11 28 04:53:33 2026
+
+IO_LOC "OUT" 15;
+IO_PORT "OUT" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=4 BANK_VCCIO=3.3;
+IO_LOC "BTN_IN" 76;
+IO_PORT "BTN_IN" IO_TYPE=LVCMOS33 PULL_MODE=UP BANK_VCCIO=3.3;

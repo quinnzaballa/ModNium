@@ -1,0 +1,25 @@
+<?xml version="1" encoding="UTF-8"?>
+<GVIO_CONFIG>
+    <Version>1.0</Version>
+    <GvioCore index="0" module_name="top" output_probe_synchronizes_with_user_clock="true" user_clock_name="clk">
+        <ProbeIns>
+            <ProbeIn index="0">
+                <SignalList>
+                    <Signal>out</Signal>
+                </SignalList>
+            </ProbeIn>
+            <ProbeIn index="1">
+                <SignalList>
+                    <Signal>out2</Signal>
+                </SignalList>
+            </ProbeIn>
+        </ProbeIns>
+        <ProbeOuts>
+            <ProbeOut index="0" value="0x0">
+                <SignalList>
+                    <Signal>in0_gvio</Signal>
+                </SignalList>
+            </ProbeOut>
+        </ProbeOuts>
+    </GvioCore>
+</GVIO_CONFIG>

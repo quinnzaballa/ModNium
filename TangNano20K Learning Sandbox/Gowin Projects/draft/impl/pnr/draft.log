@@ -7,7 +7,6 @@ Running placement......
 [10%] Placement Phase 0 completed
 [20%] Placement Phase 1 completed
 [30%] Placement Phase 2 completed
-WARN  (TA1132) :  'tck_pad_i' was determined to be a clock but was not created.
 [50%] Placement Phase 3 completed
 Running routing......
 [60%] Routing Phase 0 completed
@@ -27,5 +26,5 @@ Generate file "C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\TangNano20K L
 Generate file "C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\TangNano20K Learning Sandbox\Gowin Projects\draft\impl\pnr\draft.rpt.html" completed
 Generate file "C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\TangNano20K Learning Sandbox\Gowin Projects\draft\impl\pnr\draft.rpt.txt" completed
 Generate file "C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\TangNano20K Learning Sandbox\Gowin Projects\draft\impl\pnr\draft.tr.html" completed
-Thu Nov 26 03:35:43 2026
+Thu Nov 26 19:06:21 2026
 

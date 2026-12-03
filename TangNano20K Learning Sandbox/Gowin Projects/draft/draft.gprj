@@ -9,6 +9,5 @@
         <File path="src/ws2812.v" type="file.verilog" enable="1"/>
         <File path="src/draft.cst" type="file.cst" enable="1"/>
         <File path="src/draft.sdc" type="file.sdc" enable="1"/>
-        <File path="src/draft.rao" type="file.gao" enable="1"/>
     </FileList>
 </Project>

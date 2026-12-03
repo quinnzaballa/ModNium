@@ -9,7 +9,7 @@
   "SubInsts" : [
    {
     "InstFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/TangNano20K Learning Sandbox/Gowin Projects/draft/src/main.v",
-    "InstLine" : 124,
+    "InstLine" : 125,
     "InstName" : "controller1",
     "ModuleFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/TangNano20K Learning Sandbox/Gowin Projects/draft/src/ws2812.v",
     "ModuleLine" : 22,

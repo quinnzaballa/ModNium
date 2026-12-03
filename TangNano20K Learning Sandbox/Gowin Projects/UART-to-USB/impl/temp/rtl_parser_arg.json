@@ -1,0 +1,17 @@
+{
+ "Device" : "GW2AR-18C",
+ "Files" : [
+  {
+   "Path" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/TangNano20K Learning Sandbox/Gowin Projects/UART-to-USB/src/main.v",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/TangNano20K Learning Sandbox/Gowin Projects/UART-to-USB/impl/temp/rtl_parser.result",
+ "Top" : "",
+ "VerilogStd" : "verilog_2001",
+ "VhdlStd" : "vhdl_93"
+}

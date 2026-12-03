@@ -1,0 +1,18 @@
+[
+ {
+  "InstFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/ARITHMETIC LOGIC UNIT/src/FADDER.v",
+  "InstLine" : 3,
+  "InstName" : "FADDER16",
+  "ModuleFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/ARITHMETIC LOGIC UNIT/src/FADDER.v",
+  "ModuleLine" : 3,
+  "ModuleName" : "FADDER16"
+ },
+ {
+  "InstFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/ARITHMETIC LOGIC UNIT/src/Macro_ALU.v",
+  "InstLine" : 3,
+  "InstName" : "Macro_ALU",
+  "ModuleFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/ARITHMETIC LOGIC UNIT/src/Macro_ALU.v",
+  "ModuleLine" : 3,
+  "ModuleName" : "Macro_ALU"
+ }
+]

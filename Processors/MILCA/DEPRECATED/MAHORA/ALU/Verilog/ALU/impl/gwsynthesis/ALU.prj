@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gowin-synthesis-project>
+<Project>
+    <Version>beta</Version>
+    <Device id="GW2AR-18C" package="QFN88" speed="8" partNumber="GW2AR-LV18QN88C8/I7"/>
+    <FileList>
+        <File path="C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\ALU\src\LUNIT_gowin.vp" type="verilog"/>
+        <File path="C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\ALU\src\main.v" type="verilog"/>
+        <File path="C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GVIO\GW_GVIO_0\gw_gvio_ao_top.v" type="gvio"/>
+        <File path="C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\GVIO\GW_GVIO_CON\gw_gvio_con_top.v" type="gvio"/>
+        <File path="C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\data\ipcores\gw_jtag.v" type="gvio"/>
+        <File path="C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\ALU\impl\gwsynthesis\GVIO\gw_gvio_top.v" type="gvio"/>
+    </FileList>
+    <OptionList>
+        <Option type="disable_insert_pad" value="0"/>
+        <Option type="global_freq" value="100.000"/>
+        <Option type="include_path" value="C:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/data/ipcores/GVIO"/>
+        <Option type="include_path" value="C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/ALU/impl/gwsynthesis/GVIO"/>
+        <Option type="looplimit" value="2000"/>
+        <Option type="output_file" value="C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\ALU\impl\gwsynthesis\ALU.vg"/>
+        <Option type="print_all_synthesis_warning" value="0"/>
+        <Option type="ram_rw_check" value="0"/>
+        <Option type="vcc" value="1.0"/>
+        <Option type="verilog_language" value="verilog-2001"/>
+        <Option type="vhdl_language" value="vhdl-1993"/>
+    </OptionList>
+</Project>

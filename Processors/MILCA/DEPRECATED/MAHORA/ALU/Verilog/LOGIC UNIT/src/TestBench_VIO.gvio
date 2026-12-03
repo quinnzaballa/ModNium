@@ -1,0 +1,77 @@
+<?xml version="1" encoding="UTF-8"?>
+<GVIO_CONFIG>
+    <Version>1.0</Version>
+    <GvioCore index="0" module_name="TBench" output_probe_synchronizes_with_user_clock="false" user_clock_name="">
+        <ProbeIns>
+            <ProbeIn index="0">
+                <SignalList>
+                    <Bus name="OUTx[15:0]">
+                        <Signal>OUTx[15]</Signal>
+                        <Signal>OUTx[14]</Signal>
+                        <Signal>OUTx[13]</Signal>
+                        <Signal>OUTx[12]</Signal>
+                        <Signal>OUTx[11]</Signal>
+                        <Signal>OUTx[10]</Signal>
+                        <Signal>OUTx[9]</Signal>
+                        <Signal>OUTx[8]</Signal>
+                        <Signal>OUTx[7]</Signal>
+                        <Signal>OUTx[6]</Signal>
+                        <Signal>OUTx[5]</Signal>
+                        <Signal>OUTx[4]</Signal>
+                        <Signal>OUTx[3]</Signal>
+                        <Signal>OUTx[2]</Signal>
+                        <Signal>OUTx[1]</Signal>
+                        <Signal>OUTx[0]</Signal>
+                    </Bus>
+                </SignalList>
+            </ProbeIn>
+        </ProbeIns>
+        <ProbeOuts>
+            <ProbeOut index="0" value="0x000000000">
+                <SignalList>
+                    <Bus name="IN1x[15:0]">
+                        <Signal>IN1x[15]</Signal>
+                        <Signal>IN1x[14]</Signal>
+                        <Signal>IN1x[13]</Signal>
+                        <Signal>IN1x[12]</Signal>
+                        <Signal>IN1x[11]</Signal>
+                        <Signal>IN1x[10]</Signal>
+                        <Signal>IN1x[9]</Signal>
+                        <Signal>IN1x[8]</Signal>
+                        <Signal>IN1x[7]</Signal>
+                        <Signal>IN1x[6]</Signal>
+                        <Signal>IN1x[5]</Signal>
+                        <Signal>IN1x[4]</Signal>
+                        <Signal>IN1x[3]</Signal>
+                        <Signal>IN1x[2]</Signal>
+                        <Signal>IN1x[1]</Signal>
+                        <Signal>IN1x[0]</Signal>
+                    </Bus>
+                    <Bus name="IN2x[15:0]">
+                        <Signal>IN2x[15]</Signal>
+                        <Signal>IN2x[14]</Signal>
+                        <Signal>IN2x[13]</Signal>
+                        <Signal>IN2x[12]</Signal>
+                        <Signal>IN2x[11]</Signal>
+                        <Signal>IN2x[10]</Signal>
+                        <Signal>IN2x[9]</Signal>
+                        <Signal>IN2x[8]</Signal>
+                        <Signal>IN2x[7]</Signal>
+                        <Signal>IN2x[6]</Signal>
+                        <Signal>IN2x[5]</Signal>
+                        <Signal>IN2x[4]</Signal>
+                        <Signal>IN2x[3]</Signal>
+                        <Signal>IN2x[2]</Signal>
+                        <Signal>IN2x[1]</Signal>
+                        <Signal>IN2x[0]</Signal>
+                    </Bus>
+                    <Bus name="MDSL[2:0]">
+                        <Signal>MDSL[2]</Signal>
+                        <Signal>MDSL[1]</Signal>
+                        <Signal>MDSL[0]</Signal>
+                    </Bus>
+                </SignalList>
+            </ProbeOut>
+        </ProbeOuts>
+    </GvioCore>
+</GVIO_CONFIG>

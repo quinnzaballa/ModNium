@@ -4,7 +4,6 @@
 -cst C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\TangNano20K Learning Sandbox\Gowin Projects\draft\src\draft.cst
 -cfg C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\TangNano20K Learning Sandbox\Gowin Projects\draft\impl\pnr\device.cfg
 -sdc C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\TangNano20K Learning Sandbox\Gowin Projects\draft\src\draft.sdc
--gao_crc 0111101001011010
 -bit
 -tr
 -ph
@@ -17,4 +16,3 @@
 -correct_hold 1
 -route_maxfan 23
 -global_freq 100.000
--rtl_gao

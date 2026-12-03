@@ -1,0 +1,15 @@
+<?xml version="1" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW2AR-18C" pn="GW2AR-LV18QN88C8/I7">gw2ar18c-000</Device>
+    <FileList>
+        <File path="src/FADDER.v" type="file.verilog" enable="1"/>
+        <File path="src/LUNIT_gowin.vp" type="file.verilog" enable="1"/>
+        <File path="src/Macro_ALU.v" type="file.verilog" enable="1"/>
+        <File path="src/TestBench.v" type="file.verilog" enable="0"/>
+        <File path="src/ARITHMETIC LOGIC UNIT.cst" type="file.cst" enable="1"/>
+        <File path="src/TB.gvio" type="file.gvio" enable="0"/>
+    </FileList>
+</Project>

@@ -83,7 +83,7 @@ table.detail_table th.label {  min-width: 8%; width: 8%; }
 </tr>
 <tr>
 <td class="label">Created Time</td>
-<td>Thu Nov 26 03:35:43 2026
+<td>Thu Nov 26 19:06:21 2026
 </td>
 </tr>
 <tr>
@@ -97,24 +97,24 @@ table.detail_table th.label {  min-width: 8%; width: 8%; }
 <tr>
 <td class="label">Place & Route Process</td>
 <td>Running placement:
-   Placement Phase 0: CPU time = 0h 0m 0.033s, Elapsed time = 0h 0m 0.033s
-   Placement Phase 1: CPU time = 0h 0m 0.172s, Elapsed time = 0h 0m 0.172s
-   Placement Phase 2: CPU time = 0h 0m 0.061s, Elapsed time = 0h 0m 0.06s
-   Placement Phase 3: CPU time = 0h 0m 0.544s, Elapsed time = 0h 0m 0.544s
-   Total Placement: CPU time = 0h 0m 0.81s, Elapsed time = 0h 0m 0.809s
+   Placement Phase 0: CPU time = 0h 0m 0.053s, Elapsed time = 0h 0m 0.053s
+   Placement Phase 1: CPU time = 0h 0m 0.23s, Elapsed time = 0h 0m 0.23s
+   Placement Phase 2: CPU time = 0h 0m 0.016s, Elapsed time = 0h 0m 0.016s
+   Placement Phase 3: CPU time = 0h 0m 0.78s, Elapsed time = 0h 0m 0.78s
+   Total Placement: CPU time = 0h 0m 1s, Elapsed time = 0h 0m 1s
 Running routing:
-   Routing Phase 0: CPU time = 0h 0m 0s, Elapsed time = 0h 0m 0s
-   Routing Phase 1: CPU time = 0h 0m 0.113s, Elapsed time = 0h 0m 0.113s
-   Routing Phase 2: CPU time = 0h 0m 0.367s, Elapsed time = 0h 0m 0.367s
+   Routing Phase 0: CPU time = 0h 0m 0.001s, Elapsed time = 0h 0m 0s
+   Routing Phase 1: CPU time = 0h 0m 0.158s, Elapsed time = 0h 0m 0.158s
+   Routing Phase 2: CPU time = 0h 0m 0.323s, Elapsed time = 0h 0m 0.323s
    Routing Phase 3: CPU time = 0h 0m 0s, Elapsed time = 0h 0m 0s
-   Total Routing: CPU time = 0h 0m 0.48s, Elapsed time = 0h 0m 0.48s
+   Total Routing: CPU time = 0h 0m 0.482s, Elapsed time = 0h 0m 0.481s
 Generate output files:
    CPU time = 0h 0m 2s, Elapsed time = 0h 0m 2s
 </td>
 </tr>
 <tr>
 <td class="label">Total Time and Memory Usage</td>
-<td>CPU time = 0h 0m 3s, Elapsed time = 0h 0m 3s, Peak memory usage = 439MB</td>
+<td>CPU time = 0h 0m 3s, Elapsed time = 0h 0m 3s, Peak memory usage = 450MB</td>
 </tr>
 </table>
 <br/>
@@ -129,12 +129,12 @@ Generate output files:
 </tr>
 <tr>
 <td class="label">Logic</td>
-<td>594/20736</td>
-<td>3%</td>
+<td>197/20736</td>
+<td><1%</td>
 </tr>
 <tr>
 <td class="label">&nbsp &nbsp --LUT,ALU,ROM16</td>
-<td>594(536 LUT, 58 ALU, 0 ROM16)</td>
+<td>197(156 LUT, 41 ALU, 0 ROM16)</td>
 <td>-</td>
 </tr>
 <tr>
@@ -144,8 +144,8 @@ Generate output files:
 </tr>
 <tr>
 <td class="label">Register</td>
-<td>384/15750</td>
-<td>3%</td>
+<td>108/15750</td>
+<td><1%</td>
 </tr>
 <tr>
 <td class="label">&nbsp &nbsp --Logic Register as Latch</td>
@@ -154,8 +154,8 @@ Generate output files:
 </tr>
 <tr>
 <td class="label">&nbsp &nbsp --Logic Register as FF</td>
-<td>384/15552</td>
-<td>3%</td>
+<td>107/15552</td>
+<td><1%</td>
 </tr>
 <tr>
 <td class="label">&nbsp &nbsp --I/O Register as Latch</td>
@@ -164,43 +164,38 @@ Generate output files:
 </tr>
 <tr>
 <td class="label">&nbsp &nbsp --I/O Register as FF</td>
-<td>0/198</td>
-<td>0%</td>
+<td>1/198</td>
+<td><1%</td>
 </tr>
 <tr>
 <td class="label">CLS</td>
-<td>416/10368</td>
-<td>5%</td>
+<td>117/10368</td>
+<td>2%</td>
 </tr>
 <tr>
 <td class="label">I/O Port</td>
-<td>6/66</td>
-<td>10%</td>
+<td>3/66</td>
+<td>5%</td>
 </tr>
 <tr>
 <td class="label">I/O Buf</td>
-<td>6</td>
+<td>2</td>
 <td>-</td>
 </tr>
 <tr>
 <td class="label"> &nbsp &nbsp --Input Buf</td>
-<td>4</td>
+<td>1</td>
 <td>-</td>
 </tr>
 <tr>
 <td class="label"> &nbsp &nbsp --Output Buf</td>
-<td>2</td>
+<td>1</td>
 <td>-</td>
 </tr>
 <tr>
 <td class="label"> &nbsp &nbsp --Inout Buf</td>
 <td>0</td>
 <td>-</td>
-</tr>
-<tr>
-<td class="label">BSRAM</td>
-<td>1 SDPB<br/></td>
-<td>3%</td>
 </tr>
 </table>
 <h2><a name="I/O_Bank_Usage_Summary">I/O Bank Usage Summary:</a></h2>
@@ -219,7 +214,7 @@ Generate output files:
 </tr>
 <tr>
 <td class="label">bank 2</td>
-<td>4/4</td><td>100%</td>
+<td>0/4</td><td>0%</td>
 </tr>
 <tr>
 <td class="label">bank 3</td>
@@ -235,7 +230,7 @@ Generate output files:
 </tr>
 <tr>
 <td class="label">bank 6</td>
-<td>0/9</td><td>0%</td>
+<td>1/9</td><td>12%</td>
 </tr>
 <tr>
 <td class="label">bank 7</td>
@@ -252,18 +247,18 @@ Generate output files:
 </tr>
 <tr>
 <td class="label">PRIMARY</td>
-<td>2/8</td>
-<td>25%</td>
-</tr>
-<tr>
-<td class="label">LW</td>
 <td>1/8</td>
 <td>13%</td>
 </tr>
 <tr>
-<td class="label">GCLK_PIN</td>
-<td>0/5</td>
+<td class="label">LW</td>
+<td>0/8</td>
 <td>0%</td>
+</tr>
+<tr>
+<td class="label">GCLK_PIN</td>
+<td>1/5</td>
+<td>20%</td>
 </tr>
 </table>
 <br/>
@@ -277,17 +272,7 @@ Generate output files:
 <tr>
 <td class="label">clk_d</td>
 <td>PRIMARY</td>
-<td> TR TL BL</td>
-</tr>
-<tr>
-<td class="label">gw_gao_inst_0/control0[0]</td>
-<td>PRIMARY</td>
-<td> TR TL BR BL</td>
-</tr>
-<tr>
-<td class="label">gw_gao_inst_0/gao_jtag_reset</td>
-<td>LW</td>
-<td> -</td>
+<td> TL</td>
 </tr>
 </table>
 <br/>
@@ -332,51 +317,13 @@ Generate output files:
 <td>3.3</td>
 </tr>
 <tr>
-<td class="label">tms_pad_i</td>
+<td class="label">gaoclk</td>
 <td>-</td>
-<td>5/2</td>
-<td>N</td>
+<td>10/6</td>
+<td>Y</td>
 <td>in</td>
-<td>IOR25[B]</td>
-<td>TMS</td>
-<td>LVCMOS33</td>
-<td>NA</td>
-<td>UP</td>
-<td>ON</td>
-<td>NONE</td>
-<td>NA</td>
-<td>NA</td>
-<td>OFF</td>
-<td>NA</td>
-<td>3.3</td>
-</tr>
-<tr>
-<td class="label">tck_pad_i</td>
-<td>-</td>
-<td>6/2</td>
-<td>N</td>
-<td>in</td>
-<td>IOR26[A]</td>
-<td>TCK</td>
-<td>LVCMOS33</td>
-<td>NA</td>
-<td>UP</td>
-<td>ON</td>
-<td>NONE</td>
-<td>NA</td>
-<td>NA</td>
-<td>OFF</td>
-<td>NA</td>
-<td>3.3</td>
-</tr>
-<tr>
-<td class="label">tdi_pad_i</td>
-<td>-</td>
-<td>7/2</td>
-<td>N</td>
-<td>in</td>
-<td>IOR26[B]</td>
-<td>TDI</td>
+<td>IOL29[A]</td>
+<td>GCLKT_6</td>
 <td>LVCMOS33</td>
 <td>NA</td>
 <td>UP</td>
@@ -404,25 +351,6 @@ Generate output files:
 <td>OFF</td>
 <td>NA</td>
 <td>NA</td>
-<td>NA</td>
-<td>3.3</td>
-</tr>
-<tr>
-<td class="label">tdo_pad_o</td>
-<td>-</td>
-<td>8/2</td>
-<td>N</td>
-<td>out</td>
-<td>IOR25[A]</td>
-<td>TDO</td>
-<td>LVCMOS33</td>
-<td>8</td>
-<td>UP</td>
-<td>NA</td>
-<td>NA</td>
-<td>OFF</td>
-<td>NA</td>
-<td>OFF</td>
 <td>NA</td>
 <td>3.3</td>
 </tr>
@@ -1452,7 +1380,7 @@ Generate output files:
 </tr>
 <tr>
 <td class="label">10/6</td>
-<td>-</td>
+<td>gaoclk</td>
 <td>in</td>
 <td>IOL29[A]</td>
 <td>GCLKT_6</td>
@@ -1463,7 +1391,7 @@ Generate output files:
 <td>NONE</td>
 <td>NA</td>
 <td>NA</td>
-<td>NA</td>
+<td>OFF</td>
 <td>NA</td>
 <td>3.3</td>
 </tr>
@@ -2115,7 +2043,7 @@ Generate output files:
 </tr>
 <tr>
 <td class="label">8/2</td>
-<td>tdo_pad_o</td>
+<td>-</td>
 <td>out</td>
 <td>IOR25[A]</td>
 <td>TDO</td>
@@ -2126,13 +2054,13 @@ Generate output files:
 <td>NA</td>
 <td>OFF</td>
 <td>NA</td>
-<td>OFF</td>
+<td>NA</td>
 <td>NA</td>
 <td>3.3</td>
 </tr>
 <tr>
 <td class="label">5/2</td>
-<td>tms_pad_i</td>
+<td>-</td>
 <td>in</td>
 <td>IOR25[B]</td>
 <td>TMS</td>
@@ -2143,13 +2071,13 @@ Generate output files:
 <td>NONE</td>
 <td>NA</td>
 <td>NA</td>
-<td>OFF</td>
+<td>NA</td>
 <td>NA</td>
 <td>3.3</td>
 </tr>
 <tr>
 <td class="label">6/2</td>
-<td>tck_pad_i</td>
+<td>-</td>
 <td>in</td>
 <td>IOR26[A]</td>
 <td>TCK</td>
@@ -2160,13 +2088,13 @@ Generate output files:
 <td>NONE</td>
 <td>NA</td>
 <td>NA</td>
-<td>OFF</td>
+<td>NA</td>
 <td>NA</td>
 <td>3.3</td>
 </tr>
 <tr>
 <td class="label">7/2</td>
-<td>tdi_pad_i</td>
+<td>-</td>
 <td>in</td>
 <td>IOR26[B]</td>
 <td>TDI</td>
@@ -2177,7 +2105,7 @@ Generate output files:
 <td>NONE</td>
 <td>NA</td>
 <td>NA</td>
-<td>OFF</td>
+<td>NA</td>
 <td>NA</td>
 <td>3.3</td>
 </tr>

@@ -1,0 +1,44 @@
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file 'C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\LOGIC UNITS\src\LUNIT.v'
+Analyzing Verilog file 'C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\LOGIC UNITS\src\CLU.v'
+Analyzing Verilog file 'C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\LOGIC UNITS\src\AND.v'
+Analyzing Verilog file 'C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\LOGIC UNITS\src\OR.v'
+Analyzing Verilog file 'C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\LOGIC UNITS\src\XOR.v'
+Compiling module 'LUNIT'("C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\LOGIC UNITS\src\LUNIT.v":15)
+Compiling module 'CLU'("C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\LOGIC UNITS\src\CLU.v":10)
+Compiling module 'DRIVER16'("C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\LOGIC UNITS\src\LUNIT.v":153)
+Compiling module 'MUX2_1'("C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\LOGIC UNITS\src\LUNIT.v":131)
+Compiling module 'DMUX1_2'("C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\LOGIC UNITS\src\LUNIT.v":142)
+Compiling module 'AND16'("C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\LOGIC UNITS\src\AND.v":6)
+Compiling module 'OR16'("C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\LOGIC UNITS\src\OR.v":6)
+Compiling module 'XOR16'("C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\LOGIC UNITS\src\XOR.v":9)
+NOTE  (EX0101) : Current top module is "LUNIT"
+[5%] Running netlist conversion ...
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+WARN  (NL0002) : The module "MUX2_1" instantiated to "LGCSEL_MUX" is swept in optimizing("C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\LOGIC UNITS\src\LUNIT.v":92)
+WARN  (NL0002) : The module "AND16" instantiated to "LogicAND" is swept in optimizing("C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\LOGIC UNITS\src\LUNIT.v":108)
+WARN  (NL0002) : The module "CLU" instantiated to "LogicCLU" is swept in optimizing("C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\LOGIC UNITS\src\LUNIT.v":44)
+WARN  (NL0002) : The module "OR16" instantiated to "LogicOR" is swept in optimizing("C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\LOGIC UNITS\src\LUNIT.v":115)
+WARN  (NL0002) : The module "XOR16" instantiated to "LogicXOR" is swept in optimizing("C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\LOGIC UNITS\src\LUNIT.v":123)
+WARN  (NL0002) : The module "MUX2_1" instantiated to "PMDE_MUX" is swept in optimizing("C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\LOGIC UNITS\src\LUNIT.v":76)
+WARN  (NL0002) : The module "MUX2_1" instantiated to "PSEL_MUX" is swept in optimizing("C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\LOGIC UNITS\src\LUNIT.v":100)
+WARN  (NL0002) : The module "DMUX1_2" instantiated to "PXOR_DMUX" is swept in optimizing("C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\LOGIC UNITS\src\LUNIT.v":84)
+[95%] Generate netlist file "C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\LOGIC UNITS\src\LUNIT\temp\gwsyn\LUNIT.vg" completed
+Generate wrapper file "C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\LOGIC UNITS\src\LUNIT\temp\gwsyn\LUNIT_wrapper.v" completed
+[100%] Generate report file "C:\Users\quinn matthew\OneDrive\Desktop\ModNium ISA\Processors\MILCA\MAHORA\ALU\Verilog\LOGIC UNITS\src\LUNIT\temp\gwsyn\LUNIT_syn.rpt.html" completed
+GowinSynthesis finish

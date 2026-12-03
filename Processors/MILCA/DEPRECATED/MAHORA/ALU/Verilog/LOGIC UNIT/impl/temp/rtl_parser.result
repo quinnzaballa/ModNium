@@ -1,0 +1,84 @@
+[
+ {
+  "InstFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/LOGIC UNITS/src/LUNIT.v",
+  "InstLine" : 15,
+  "InstName" : "LUNIT",
+  "ModuleFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/LOGIC UNITS/src/LUNIT.v",
+  "ModuleLine" : 15,
+  "ModuleName" : "LUNIT",
+  "SubInsts" : [
+   {
+    "InstFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/LOGIC UNITS/src/LUNIT.v",
+    "InstLine" : 41,
+    "InstName" : "LogicCLU",
+    "ModuleFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/LOGIC UNITS/src/CLU.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "CLU"
+   },
+   {
+    "InstFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/LOGIC UNITS/src/LUNIT.v",
+    "InstLine" : 64,
+    "InstName" : "LogicDRV",
+    "ModuleFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/LOGIC UNITS/src/LUNIT.v",
+    "ModuleLine" : 153,
+    "ModuleName" : "DRIVER16"
+   },
+   {
+    "InstFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/LOGIC UNITS/src/LUNIT.v",
+    "InstLine" : 71,
+    "InstName" : "PMDE_MUX",
+    "ModuleFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/LOGIC UNITS/src/LUNIT.v",
+    "ModuleLine" : 131,
+    "ModuleName" : "MUX2_1"
+   },
+   {
+    "InstFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/LOGIC UNITS/src/LUNIT.v",
+    "InstLine" : 79,
+    "InstName" : "PXOR_DMUX",
+    "ModuleFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/LOGIC UNITS/src/LUNIT.v",
+    "ModuleLine" : 142,
+    "ModuleName" : "DMUX1_2"
+   },
+   {
+    "InstFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/LOGIC UNITS/src/LUNIT.v",
+    "InstLine" : 87,
+    "InstName" : "LGCSEL_MUX",
+    "ModuleFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/LOGIC UNITS/src/LUNIT.v",
+    "ModuleLine" : 131,
+    "ModuleName" : "MUX2_1"
+   },
+   {
+    "InstFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/LOGIC UNITS/src/LUNIT.v",
+    "InstLine" : 95,
+    "InstName" : "PSEL_MUX",
+    "ModuleFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/LOGIC UNITS/src/LUNIT.v",
+    "ModuleLine" : 131,
+    "ModuleName" : "MUX2_1"
+   },
+   {
+    "InstFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/LOGIC UNITS/src/LUNIT.v",
+    "InstLine" : 104,
+    "InstName" : "LogicAND",
+    "ModuleFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/LOGIC UNITS/src/AND.v",
+    "ModuleLine" : 6,
+    "ModuleName" : "AND16"
+   },
+   {
+    "InstFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/LOGIC UNITS/src/LUNIT.v",
+    "InstLine" : 111,
+    "InstName" : "LogicOR",
+    "ModuleFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/LOGIC UNITS/src/OR.v",
+    "ModuleLine" : 6,
+    "ModuleName" : "OR16"
+   },
+   {
+    "InstFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/LOGIC UNITS/src/LUNIT.v",
+    "InstLine" : 118,
+    "InstName" : "LogicXOR",
+    "ModuleFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/LOGIC UNITS/src/XOR.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "XOR16"
+   }
+  ]
+ }
+]

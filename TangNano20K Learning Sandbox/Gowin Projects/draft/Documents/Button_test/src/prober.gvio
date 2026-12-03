@@ -1,0 +1,28 @@
+<?xml version="1" encoding="UTF-8"?>
+<GVIO_CONFIG>
+    <Version>1.0</Version>
+    <GvioCore index="0" module_name="wokwi" output_probe_synchronizes_with_user_clock="false" user_clock_name="">
+        <ProbeIns>
+            <ProbeIn index="0">
+                <SignalList>
+                    <Bus name="rCount[5:0]">
+                        <Signal>rCount[5]</Signal>
+                        <Signal>rCount[4]</Signal>
+                        <Signal>rCount[3]</Signal>
+                        <Signal>rCount[2]</Signal>
+                        <Signal>rCount[1]</Signal>
+                        <Signal>rCount[0]</Signal>
+                    </Bus>
+                    <Signal>OUT</Signal>
+                </SignalList>
+            </ProbeIn>
+        </ProbeIns>
+        <ProbeOuts>
+            <ProbeOut index="0" value="0x0">
+                <SignalList>
+                    <Signal>TRIG_RESET</Signal>
+                </SignalList>
+            </ProbeOut>
+        </ProbeOuts>
+    </GvioCore>
+</GVIO_CONFIG>

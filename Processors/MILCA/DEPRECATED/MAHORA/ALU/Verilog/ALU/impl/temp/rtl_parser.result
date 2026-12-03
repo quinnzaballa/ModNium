@@ -1,0 +1,20 @@
+[
+ {
+  "InstFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/ALU/src/main.v",
+  "InstLine" : 1,
+  "InstName" : "ALU_top",
+  "ModuleFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/ALU/src/main.v",
+  "ModuleLine" : 1,
+  "ModuleName" : "ALU_top",
+  "SubInsts" : [
+   {
+    "InstFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/ALU/src/main.v",
+    "InstLine" : 8,
+    "InstName" : "LUNIT0",
+    "ModuleFile" : "C:/Users/quinn matthew/OneDrive/Desktop/ModNium ISA/Processors/MILCA/MAHORA/ALU/Verilog/ALU/src/LUNIT_gowin.vp",
+    "ModuleLine" : 36,
+    "ModuleName" : "LUNIT"
+   }
+  ]
+ }
+]

@@ -1,6 +1,7 @@
 module top (
     input  wire clk,
-    output wire wsx0
+    output wire wsx0,
+    input wire gaoclk
 );
 
     localparam [24:0] ONE_SEC = 25'd27_000_000;

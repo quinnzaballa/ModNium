@@ -1,0 +1,74 @@
+<?xml version="1" encoding="UTF-8"?>
+<GVIO_CONFIG>
+    <Version>1.0</Version>
+    <GvioCore index="0" module_name="testbench" output_probe_synchronizes_with_user_clock="false" user_clock_name="">
+        <ProbeIns>
+            <ProbeIn index="0">
+                <SignalList>
+                    <Bus name="SUM[15:0]">
+                        <Signal>SUM[15]</Signal>
+                        <Signal>SUM[14]</Signal>
+                        <Signal>SUM[13]</Signal>
+                        <Signal>SUM[12]</Signal>
+                        <Signal>SUM[11]</Signal>
+                        <Signal>SUM[10]</Signal>
+                        <Signal>SUM[9]</Signal>
+                        <Signal>SUM[8]</Signal>
+                        <Signal>SUM[7]</Signal>
+                        <Signal>SUM[6]</Signal>
+                        <Signal>SUM[5]</Signal>
+                        <Signal>SUM[4]</Signal>
+                        <Signal>SUM[3]</Signal>
+                        <Signal>SUM[2]</Signal>
+                        <Signal>SUM[1]</Signal>
+                        <Signal>SUM[0]</Signal>
+                    </Bus>
+                    <Signal>COUT</Signal>
+                </SignalList>
+            </ProbeIn>
+        </ProbeIns>
+        <ProbeOuts>
+            <ProbeOut index="0" value="0x000000000">
+                <SignalList>
+                    <Bus name="INA[15:0]">
+                        <Signal>INA[15]</Signal>
+                        <Signal>INA[14]</Signal>
+                        <Signal>INA[13]</Signal>
+                        <Signal>INA[12]</Signal>
+                        <Signal>INA[11]</Signal>
+                        <Signal>INA[10]</Signal>
+                        <Signal>INA[9]</Signal>
+                        <Signal>INA[8]</Signal>
+                        <Signal>INA[7]</Signal>
+                        <Signal>INA[6]</Signal>
+                        <Signal>INA[5]</Signal>
+                        <Signal>INA[4]</Signal>
+                        <Signal>INA[3]</Signal>
+                        <Signal>INA[2]</Signal>
+                        <Signal>INA[1]</Signal>
+                        <Signal>INA[0]</Signal>
+                    </Bus>
+                    <Bus name="INB[15:0]">
+                        <Signal>INB[15]</Signal>
+                        <Signal>INB[14]</Signal>
+                        <Signal>INB[13]</Signal>
+                        <Signal>INB[12]</Signal>
+                        <Signal>INB[11]</Signal>
+                        <Signal>INB[10]</Signal>
+                        <Signal>INB[9]</Signal>
+                        <Signal>INB[8]</Signal>
+                        <Signal>INB[7]</Signal>
+                        <Signal>INB[6]</Signal>
+                        <Signal>INB[5]</Signal>
+                        <Signal>INB[4]</Signal>
+                        <Signal>INB[3]</Signal>
+                        <Signal>INB[2]</Signal>
+                        <Signal>INB[1]</Signal>
+                        <Signal>INB[0]</Signal>
+                    </Bus>
+                    <Signal>CIN</Signal>
+                </SignalList>
+            </ProbeOut>
+        </ProbeOuts>
+    </GvioCore>
+</GVIO_CONFIG>
